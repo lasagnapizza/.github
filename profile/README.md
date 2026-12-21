@@ -75,19 +75,19 @@
 
 <table align="center">
   <tr>
-    <td width="100%"><a href="https://paste.lasagna.pizza"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/paste.webp" width="96" align="left" alt="A plate holding a flat, perfectly rectangular sheet of tomato paste with one basil leaf in its centre"></a><b><a href="https://paste.lasagna.pizza">10. Paste</a></b><br>Like pastebin, but it renders. Served flat.</td>
+    <td width="900"><a href="https://paste.lasagna.pizza"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/paste.webp" width="96" align="left" alt="A plate holding a flat, perfectly rectangular sheet of tomato paste with one basil leaf in its centre"></a><b><a href="https://paste.lasagna.pizza">10. Paste</a></b><br>Like pastebin, but it renders. Served flat.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
   <tr>
-    <td width="100%"><a href="https://quotes.lasagna.pizza"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/quotes.webp" width="96" align="left" alt="A cracked fortune cookie on a plate with a blank paper slip far too long, trailing off the table"></a><b><a href="https://quotes.lasagna.pizza">11. Quotes</a></b><br>One cookie. Public and fast. It does not ask who you are.</td>
+    <td width="900"><a href="https://quotes.lasagna.pizza"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/quotes.webp" width="96" align="left" alt="A cracked fortune cookie on a plate with a blank paper slip far too long, trailing off the table"></a><b><a href="https://quotes.lasagna.pizza">11. Quotes</a></b><br>One cookie. Public and fast. It does not ask who you are.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
   <tr>
-    <td width="100%"><a href="https://chat.lasagna.pizza"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/chat.webp" width="96" align="left" alt="Two paper cups on a plate joined by a string, like a tin can telephone"></a><b><a href="https://chat.lasagna.pizza">12. Chat</a></b><br>Table talk. Just type. The room hears it in real time. Behave.</td>
+    <td width="900"><a href="https://chat.lasagna.pizza"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/chat.webp" width="96" align="left" alt="Two paper cups on a plate joined by a string, like a tin can telephone"></a><b><a href="https://chat.lasagna.pizza">12. Chat</a></b><br>Table talk. Just type. The room hears it in real time. Behave.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
   <tr>
-    <td width="100%"><a href="https://journal.lasagna.pizza"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/journal.webp" width="96" align="left" alt="One breadstick standing upright by itself in the middle of an empty plate"></a><b><a href="https://journal.lasagna.pizza">13. Journal</a></b><br>When you sit down, the cursor is already blinking.</td>
+    <td width="900"><a href="https://journal.lasagna.pizza"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/journal.webp" width="96" align="left" alt="One breadstick standing upright by itself in the middle of an empty plate"></a><b><a href="https://journal.lasagna.pizza">13. Journal</a></b><br>When you sit down, the cursor is already blinking.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
 </table>
@@ -98,23 +98,23 @@
 
 <table align="center">
   <tr>
-    <td width="100%"><a href="https://github.com/lasagnapizza/mdreader"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/reader.webp" width="64" align="left" alt="A bowl of alphabet soup whose letters float in straight even rows like lines of text"></a><b><a href="https://github.com/lasagnapizza/mdreader">14. Markdown Reader</a></b><br>Alphabet soup, already in order. Not for stirring. You open it, you read it.</td>
+    <td width="900"><a href="https://github.com/lasagnapizza/mdreader"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/reader.webp" width="64" align="left" alt="A bowl of alphabet soup whose letters float in straight even rows like lines of text"></a><b><a href="https://github.com/lasagnapizza/mdreader">14. Markdown Reader</a></b><br>Alphabet soup, already in order. Not for stirring. You open it, you read it.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
   <tr>
-    <td width="100%"><a href="https://github.com/lasagnapizza/claude-hr"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/hr.webp" width="64" align="left" alt="A service bell sitting in the middle of a plate"></a><b><a href="https://github.com/lasagnapizza/claude-hr">15. Human Resources</a></b><br>For complaints about the service. A grievance procedure for the machine.</td>
+    <td width="900"><a href="https://github.com/lasagnapizza/claude-hr"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/hr.webp" width="64" align="left" alt="A service bell sitting in the middle of a plate"></a><b><a href="https://github.com/lasagnapizza/claude-hr">15. Human Resources</a></b><br>For complaints about the service. A grievance procedure for the machine.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
   <tr>
-    <td width="100%"><a href="https://github.com/lasagnapizza/lazystash"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/stash.webp" width="64" align="left" alt="A square stack of four identical foil parcels on a plate, each with a blank tape label"></a><b><a href="https://github.com/lasagnapizza/lazystash">16. Lazystash</a></b><br>Your Git stashes, wrapped and labelled. Yours, from earlier.</td>
+    <td width="900"><a href="https://github.com/lasagnapizza/lazystash"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/stash.webp" width="64" align="left" alt="A square stack of four identical foil parcels on a plate, each with a blank tape label"></a><b><a href="https://github.com/lasagnapizza/lazystash">16. Lazystash</a></b><br>Your Git stashes, wrapped and labelled. Yours, from earlier.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
   <tr>
-    <td width="100%"><a href="https://github.com/lasagnapizza/journal-cli"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/journalcli.webp" width="64" align="left" alt="One breadstick lying flat near the bottom of an empty plate, like an underscore"></a><b><a href="https://github.com/lasagnapizza/journal-cli">17. Journal CLI</a></b><br>The same journal, in a terminal. The cursor lies down.</td>
+    <td width="900"><a href="https://github.com/lasagnapizza/journal-cli"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/journalcli.webp" width="64" align="left" alt="One breadstick lying flat near the bottom of an empty plate, like an underscore"></a><b><a href="https://github.com/lasagnapizza/journal-cli">17. Journal CLI</a></b><br>The same journal, in a terminal. The cursor lies down.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
   <tr>
-    <td width="100%"><a href="https://github.com/lasagnapizza/arch-mirror-sync"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/mirror.webp" width="64" align="left" alt="A small round mirror lying in the middle of a plate, reflecting the flash"></a><b><a href="https://github.com/lasagnapizza/arch-mirror-sync">18. Arch Mirror</a></b><br>A mirror of Arch Linux that keeps itself in sync.</td>
+    <td width="900"><a href="https://github.com/lasagnapizza/arch-mirror-sync"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/mirror.webp" width="64" align="left" alt="A small round mirror lying in the middle of a plate, reflecting the flash"></a><b><a href="https://github.com/lasagnapizza/arch-mirror-sync">18. Arch Mirror</a></b><br>A mirror of Arch Linux that keeps itself in sync.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
 </table>
