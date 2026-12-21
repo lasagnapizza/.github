@@ -110,11 +110,7 @@
     <td align="right"><b>0.00</b></td>
   </tr>
   <tr>
-    <td width="900"><a href="https://github.com/lasagnapizza/journal-cli"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/journalcli.webp" width="64" align="left" alt="One breadstick lying flat near the bottom of an empty plate, like an underscore"></a><b><a href="https://github.com/lasagnapizza/journal-cli">17. Journal CLI</a></b><br>The same journal, in a terminal. The cursor lies down.</td>
-    <td align="right"><b>0.00</b></td>
-  </tr>
-  <tr>
-    <td width="900"><a href="https://github.com/lasagnapizza/arch-mirror-sync"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/mirror.webp" width="64" align="left" alt="A small round mirror lying in the middle of a plate, reflecting the flash"></a><b><a href="https://github.com/lasagnapizza/arch-mirror-sync">18. Arch Mirror</a></b><br>A mirror of Arch Linux that keeps itself in sync.</td>
+    <td width="900"><a href="https://github.com/lasagnapizza/arch-mirror-sync"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/mirror.webp" width="64" align="left" alt="A small round mirror lying in the middle of a plate, reflecting the flash"></a><b><a href="https://github.com/lasagnapizza/arch-mirror-sync">17. Arch Mirror</a></b><br>A mirror of Arch Linux that keeps itself in sync.</td>
     <td align="right"><b>0.00</b></td>
   </tr>
 </table>
