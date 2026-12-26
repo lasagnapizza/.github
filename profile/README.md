@@ -115,6 +115,33 @@
   </tr>
 </table>
 
+<h3 align="center">Dolci</h3>
+
+<p align="center"><em>Small, sweet, gone in under a minute.</em></p>
+
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/@youknowhatsreallycool"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/cool.webp" width="230" alt="A single ice cube in the middle of a plate, starting to melt"></a><br>
+      <b><a href="https://www.youtube.com/@youknowhatsreallycool">18. You know what’s really cool?</a></b><br>
+      One strange fact, told with a straight face.<br>
+      <b>0.00</b>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/@quelabibliadiceque"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/biblia.webp" width="230" alt="A cookie in the shape of a fish on a plate, with a gold coin in its mouth"></a><br>
+      <b><a href="https://www.youtube.com/@quelabibliadiceque">19. ¿Que la Biblia dice qué?</a></b><br>
+      The odd parts of the good book, told with affection. In Spanish.<br>
+      <b>0.00</b>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/@sabiasquestopaso"><img src="https://raw.githubusercontent.com/lasagnapizza/.github/main/profile/dishes/sabias.webp" width="230" alt="A small chocolate boot on a plate under a glass dome, like a relic in a museum"></a><br>
+      <b><a href="https://www.youtube.com/@sabiasquestopaso">20. ¿Sabías que esto pasó?</a></b><br>
+      A general gave his own leg a state funeral. It happened. In Spanish.<br>
+      <b>0.00</b>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   No reservations. No waiters. Seat yourself.<br>
   Family owned. The family is not here.<br>
